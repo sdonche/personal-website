@@ -50,8 +50,8 @@ AddType image/avif .avif
 
 # Repo housekeeping files are deployed alongside the site — don't serve them.
 # (.well-known must stay reachable for SSL renewal, so only block specifics.)
-RedirectMatch 404 ^/\.git(/|$)
-RedirectMatch 404 ^/(README\.md|\.gitignore)$
+RedirectMatch 404 ^/\.(git|t3)(/|$)
+RedirectMatch 404 ^/(README\.md|\.gitignore|t3\.json)$
 
 # Gzip compression
 <IfModule mod_deflate.c>
