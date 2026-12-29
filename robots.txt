@@ -1,4 +1,7 @@
 User-agent: *
+# Only this file can grant ai-input; Cloudflare's managed robots.txt never does.
+# Spec: https://contentsignals.org
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://samdonche.com/sitemap.xml
